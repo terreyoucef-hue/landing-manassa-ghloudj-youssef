@@ -1,0 +1,958 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="منصة الأستاذ غلوج يوسف — مذكرات وفروض واختبارات ومخطط سنوي وقصاصات ومكتبة تصاميم ومساعد ذكي، مجانية ومفتوحة بلا اشتراك ولا تفعيل." />
+<link rel="icon" href="data:," />
+<title>منصة الأستاذ – غلوج يوسف | مذكرات واختبارات ومساعد ذكي للأستاذ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#FFFFFF; --bg-soft:#F8FAFC; --bg-faq:#F5F7FB;
+  --ink:#0F172A; --ink2:#1E293B; --body:#475569; --muted:#64748B;
+  --line:#E2E8F0; --line-soft:#EDF2F7;
+  --blue:#0067C0; --blue-dark:#004F94; --blue-link:#2563EB; --blue-border:#4590D1;
+  --disc:#DBEAFE; --disc-soft:#EFF6FF;
+  --hero-1:#09417F; --hero-2:#0359A8; --hero-3:#0062B9; --hero-4:#165DC5;
+  --cta-1:#0A4789; --cta-2:#2A7CC5; --cta-3:#414BD0;
+  --yellow:#FFE699; --green:#4ADE80;
+  --card:#FFFFFF; --shadow:0 10px 30px rgba(15,23,42,.08); --shadow-lg:0 24px 60px rgba(9,65,127,.25);
+  --radius:14px;
+  color-scheme:light;
+}
+[data-theme="dark"]{
+  --bg:#0B1526; --bg-soft:#0F1D33; --bg-faq:#0D1A2E;
+  --ink:#F1F5F9; --ink2:#E2E8F0; --body:#B6C2D2; --muted:#8FA3BC;
+  --line:#22344E; --line-soft:#1B2C44;
+  --disc:#17365C; --disc-soft:#122A49;
+  --card:#101F36; --shadow:0 10px 30px rgba(0,0,0,.35); --shadow-lg:0 24px 60px rgba(0,0,0,.5);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Cairo',system-ui,sans-serif;background:var(--bg);color:var(--body);font-size:16.5px;line-height:1.85;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{color:var(--ink);margin:0;line-height:1.45}
+h1{font-size:clamp(32px,5.4vw,54px);font-weight:900}
+h2{font-size:clamp(25px,3.6vw,35px);font-weight:800}
+h3{font-size:20px;font-weight:700}
+p{margin:0}
+a{color:var(--blue-link);text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+button,[role="button"],a.btn,summary{min-height:2.25rem}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+.sec-head{text-align:center;max-width:760px;margin:0 auto 46px}
+.sec-tag{display:inline-block;color:var(--blue);font-weight:800;font-size:15px;margin-bottom:8px}
+.sec-head p{margin-top:12px;font-size:17px}
+.soft{background:var(--bg-soft)}
+svg.ic{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+/* ---------- Header ---------- */
+header{position:sticky;top:0;z-index:60;background:var(--bg);border-bottom:1px solid var(--line-soft);box-shadow:0 2px 14px rgba(15,23,42,.05)}
+.hbar{display:flex;align-items:center;gap:18px;height:72px}
+.brand{display:flex;align-items:center;gap:11px;color:var(--ink);font-weight:900;font-size:19px;line-height:1.3}
+.brand .mark{width:42px;height:42px;border-radius:11px;background:linear-gradient(135deg,var(--hero-2),var(--hero-4));display:grid;place-items:center;color:#fff}
+.brand .mark svg{width:24px;height:24px}
+.brand small{display:block;font-size:12.5px;font-weight:700;color:var(--blue)}
+nav.mainnav{display:flex;gap:4px;margin-inline-start:auto}
+nav.mainnav a{color:var(--ink2);font-weight:600;font-size:15.5px;padding:9px 12px;border-radius:9px;transition:.2s}
+nav.mainnav a:hover{background:var(--disc-soft);color:var(--blue)}
+nav.mainnav a.active{background:var(--disc-soft);color:var(--blue)}
+.hbtns{display:flex;align-items:center;gap:9px}
+.iconbtn{width:42px;height:42px;border-radius:11px;border:1px solid var(--line);background:var(--card);color:var(--ink2);display:grid;place-items:center;transition:.2s}
+.iconbtn:hover{border-color:var(--blue-border);color:var(--blue)}
+.iconbtn svg{width:21px;height:21px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;font-size:16px;padding:11px 24px;border-radius:12px;border:1.5px solid transparent;transition:.2s;line-height:1.5}
+.btn svg{width:19px;height:19px}
+.btn-pri{background:var(--blue);color:#fff}
+.btn-pri:hover{background:var(--blue-dark)}
+.btn-sec{background:#fff;color:var(--blue-link);border-color:var(--blue-border)}
+.btn-sec:hover{background:var(--disc-soft)}
+.btn-white{background:#fff;color:#0A3D6E}
+.btn-white:hover{background:#EAF3FD}
+.btn-ghost{background:rgba(67,135,196,.35);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(67,135,196,.55)}
+.burger{display:none}
+.mnav{display:none;border-top:1px solid var(--line-soft);padding:10px 20px 16px;background:var(--bg)}
+.mnav.open{display:block}
+.mnav a{display:block;padding:11px 8px;color:var(--ink2);font-weight:700;border-bottom:1px solid var(--line-soft)}
+.mnav a:last-of-type{border-bottom:0}
+/* ---------- Hero ---------- */
+.hero{background:linear-gradient(135deg,var(--hero-1) 0%,var(--hero-2) 38%,var(--hero-3) 68%,var(--hero-4) 100%);position:relative;overflow:hidden;padding:76px 0 0;color:#DCEBFA;text-align:center}
+.hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(65,75,208,.4),transparent 65%);bottom:-260px;inset-inline-end:-140px;pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.35);color:#fff;font-weight:700;font-size:14.5px;padding:7px 18px;border-radius:999px}
+.badge .dot{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(74,222,128,.25)}
+.hero h1{color:#fff;margin:24px auto 16px;max-width:820px}
+.hero h1 .hl{color:var(--yellow)}
+.hero .lead{max-width:720px;margin:0 auto;font-size:18px;color:#CFE4F8}
+.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.hero-meta{margin-top:18px;font-weight:700;color:#EAF3FD;font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:900px;margin:38px auto 0}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);padding:18px 10px 14px}
+.stat b{display:block;font-size:31px;font-weight:900;color:#fff;line-height:1.2}
+.stat span{font-size:13.5px;font-weight:700;color:#CFE4F8}
+/* browser mock */
+.browser{max-width:960px;margin:46px auto 0;background:#fff;border-radius:16px 16px 0 0;box-shadow:var(--shadow-lg);overflow:hidden;text-align:start;color:var(--body)}
+[data-theme="dark"] .browser{background:#101F36}
+.bbar{display:flex;align-items:center;gap:8px;padding:11px 16px;border-bottom:1px solid var(--line-soft);background:var(--bg-soft)}
+.bbar i{width:12px;height:12px;border-radius:50%;display:block}
+.bbar .r{background:#F87171}.bbar .y{background:#FBBF24}.bbar .g{background:#34D399}
+.bbar .url{margin-inline-start:10px;background:var(--bg);border:1px solid var(--line);color:var(--muted);font-size:12.5px;font-weight:600;border-radius:8px;padding:3px 14px;direction:ltr}
+.bgrid{display:grid;grid-template-columns:1.5fr 1fr;gap:0}
+.bdoc{padding:20px 22px;border-inline-end:1px solid var(--line-soft)}
+.bdoc .off{text-align:center;color:var(--ink2);font-weight:800;font-size:14px;line-height:1.7}
+.bdoc .off small{display:block;font-weight:600;color:var(--muted);font-size:12.5px}
+table.memo{width:100%;border-collapse:collapse;margin-top:14px;font-size:13.5px}
+table.memo th,table.memo td{border:1px solid var(--line);padding:7px 10px;text-align:start}
+table.memo th{background:var(--disc-soft);color:var(--ink2);font-weight:800;width:34%}
+.bai{padding:20px;background:var(--disc-soft);display:flex;flex-direction:column;gap:10px}
+.bai h4{font-size:15.5px;display:flex;align-items:center;gap:8px;color:var(--blue-dark)}
+[data-theme="dark"] .bai h4{color:#7FB6EC}
+.bubble{background:var(--card);border:1px solid var(--line-soft);border-radius:12px;padding:9px 13px;font-size:13.5px;line-height:1.7;box-shadow:0 2px 8px rgba(15,23,42,.05)}
+.bubble.me{background:var(--blue);color:#fff;border-color:var(--blue)}
+.slider-row{display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;color:var(--muted)}
+.slider-row input{flex:1;accent-color:var(--blue)}
+/* ---------- Tour ---------- */
+.tour-steps{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:26px}
+.tstep{border:1.5px solid var(--line);background:var(--card);color:var(--ink2);font-weight:800;font-size:15.5px;padding:10px 20px;border-radius:999px;display:inline-flex;gap:9px;align-items:center;transition:.2s}
+.tstep .n{width:26px;height:26px;border-radius:50%;background:var(--disc);color:var(--blue);display:grid;place-items:center;font-size:14px}
+.tstep.on{border-color:var(--blue);background:var(--blue);color:#fff}
+.tstep.on .n{background:#fff;color:var(--blue)}
+.tpanel{display:none;max-width:880px;margin:0 auto;background:var(--card);border:1px solid var(--line-soft);border-radius:18px;box-shadow:var(--shadow);padding:28px}
+.tpanel.on{display:block}
+.tpanel h3{margin-bottom:8px}
+.tpanel .mock{margin-top:18px}
+/* generic mock */
+.mock{background:var(--bg-soft);border:1px solid var(--line-soft);border-radius:14px;padding:20px;cursor:zoom-in;position:relative}
+.mock .zoom{position:absolute;bottom:10px;inset-inline-start:12px;font-size:12px;font-weight:700;color:var(--muted);display:flex;gap:5px;align-items:center}
+.mock .zoom svg{width:14px;height:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 15px;font-weight:700;font-size:14px;color:var(--ink2)}
+.chip.sel{background:var(--blue);border-color:var(--blue);color:#fff}
+.rows{display:grid;gap:9px}
+.rrow{display:flex;justify-content:space-between;gap:12px;background:var(--card);border:1px solid var(--line-soft);border-radius:10px;padding:9px 14px;font-size:14.5px}
+.rrow b{color:var(--ink2)}
+.bar{height:10px;border-radius:99px;background:var(--disc);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--blue);border-radius:99px}
+/* ---------- Tools ---------- */
+.tgroup{margin-bottom:40px}
+.tgroup:last-child{margin-bottom:0}
+.tgroup>h3{display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.tgroup>h3 .gd{width:38px;height:38px;border-radius:10px;background:var(--disc);color:var(--blue);display:grid;place-items:center}
+.tgroup>h3 .gd svg{width:20px;height:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);padding:22px;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.card .icd{width:48px;height:48px;border-radius:12px;background:var(--disc-soft);color:var(--blue);display:grid;place-items:center;margin-bottom:13px}
+.card h3{font-size:17.5px;margin-bottom:6px}
+.card p{font-size:14.5px;line-height:1.75}
+/* ---------- Detail sections ---------- */
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;padding:56px 0;border-bottom:1px solid var(--line-soft)}
+.detail:last-child{border-bottom:0}
+.detail .num{font-size:52px;font-weight:900;color:var(--disc);line-height:1}
+[data-theme="dark"] .detail .num{color:#1D3A5F}
+.detail h2{margin:6px 0 12px}
+.detail ul{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.detail ul li{display:flex;gap:10px;font-weight:600;color:var(--ink2);font-size:15.5px}
+.detail ul li svg{width:21px;height:21px;color:var(--blue);margin-top:5px}
+.newtag{background:#DCFCE7;color:#15803D;font-size:12.5px;font-weight:800;border-radius:999px;padding:2px 11px;vertical-align:middle;margin-inline-start:8px}
+[data-theme="dark"] .newtag{background:#14532D;color:#86EFAC}
+.tpl-filter{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.tpl-filter button{border:1.5px solid var(--line);background:var(--card);color:var(--ink2);font-weight:800;font-size:14px;padding:8px 18px;border-radius:999px;transition:.2s}
+.tpl-filter button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.tpl-pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.tpl-pills .chip{transition:.2s}
+.tpl-pills .chip.hide{display:none}
+/* ---------- Steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{text-align:center;padding:10px}
+.step .sn{width:56px;height:56px;border-radius:50%;background:var(--blue);color:#fff;font-size:22px;font-weight:900;display:grid;place-items:center;margin:0 auto 13px;box-shadow:0 8px 20px rgba(0,103,192,.3)}
+.step h3{font-size:17px;margin-bottom:5px}
+.step p{font-size:14.5px}
+.reassure{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+/* ---------- Library ---------- */
+.lib-nums{display:flex;gap:44px;justify-content:center;text-align:center;margin-bottom:8px;flex-wrap:wrap}
+.lib-nums b{display:block;font-size:40px;font-weight:900;color:var(--blue);line-height:1.2}
+.lib-nums span{font-weight:700;color:var(--muted);font-size:14.5px}
+.lib-filter{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:22px 0 28px}
+.lib-filter button{border:1.5px solid var(--line);background:var(--card);color:var(--ink2);font-weight:800;font-size:14.5px;padding:9px 20px;border-radius:999px;transition:.2s}
+.lib-filter button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.libgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.libcard{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden;cursor:zoom-in;transition:transform .2s,box-shadow .2s;text-align:start;font-family:inherit;padding:0;width:100%}
+.libcard:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.libcard.hide{display:none}
+.libcard .art{background:var(--disc-soft);display:grid;place-items:center;padding:20px 10px;min-height:138px}
+.libcard .art svg{width:110px;height:88px}
+.libcard .lb{padding:13px 16px 15px}
+.libcard h3{font-size:16px}
+.libcard p{font-size:13px;color:var(--muted);font-weight:600}
+/* ---------- FAQ ---------- */
+.faqsec{background:var(--bg-faq)}
+.faq{max-width:870px;margin:0 auto;display:grid;gap:12px}
+.fitem{background:var(--card);border:1px solid var(--line-soft);border-radius:var(--radius);overflow:hidden}
+.fitem button.q{width:100%;display:flex;align-items:center;gap:14px;background:none;border:0;text-align:start;padding:17px 20px;font-family:inherit;font-size:16.5px;font-weight:800;color:var(--ink)}
+.fitem .pm{margin-inline-start:auto;width:32px;height:32px;flex:none;border-radius:9px;background:var(--disc);color:var(--blue);display:grid;place-items:center;font-size:20px;font-weight:900;line-height:1}
+.fitem .a{display:none;padding:0 20px 18px;font-size:15.5px}
+.fitem.open .a{display:block}
+/* ---------- CTA / footer ---------- */
+.cta{background:linear-gradient(130deg,var(--cta-1),var(--cta-2) 55%,var(--cta-3));text-align:center;color:#DCEBFA}
+.cta h2{color:#fff;max-width:640px;margin:0 auto 12px}
+.cta p{max-width:600px;margin:0 auto}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.badges span{border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;font-weight:700;font-size:14px;padding:7px 16px;border-radius:999px}
+footer{padding:34px 0 40px;text-align:center}
+footer .sig{color:var(--ink2);font-weight:800;font-size:15.5px}
+footer nav{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+footer nav a{font-weight:700;font-size:14.5px;padding:8px 10px}
+/* ---------- Lightbox / misc ---------- */
+.lb{position:fixed;inset:0;background:rgba(8,20,38,.82);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+.lb.open{display:flex}
+.lb-box{background:var(--bg);border-radius:18px;max-width:860px;width:100%;max-height:88vh;overflow:auto;padding:28px;position:relative}
+.lb-box .x{position:absolute;top:12px;inset-inline-end:12px}
+.lb-box h3{margin-bottom:14px;padding-inline-end:44px}
+#toTop{position:fixed;bottom:20px;inset-inline-end:20px;width:48px;height:48px;border-radius:50%;background:var(--blue);color:#fff;border:0;box-shadow:var(--shadow);display:none;place-items:center;z-index:70}
+#toTop.show{display:grid}
+.reveal{opacity:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* ---------- Responsive ---------- */
+@media(max-width:1020px){
+  nav.mainnav{display:none}
+  .burger{display:grid}
+  .hbtns .btn{display:none}
+  .libgrid{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px){
+  section{padding:58px 0}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .bgrid{grid-template-columns:1fr}
+  .bdoc{border-inline-end:0;border-bottom:1px solid var(--line-soft)}
+  .detail{grid-template-columns:1fr;gap:26px;padding:42px 0}
+  .reassure{grid-template-columns:1fr}
+  .libgrid{grid-template-columns:repeat(2,1fr)}
+  .hero{padding-top:52px}
+  .hero-btns .btn{width:100%}
+}
+@media(max-width:430px){.libgrid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hbar">
+    <a class="brand" href="#top" aria-label="منصة الأستاذ غلوج يوسف">
+      <span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.5"/><path d="M22 10v6"/></svg></span>
+      <span>منصة الأستاذ<small>غلوج يوسف · التعليم الابتدائي</small></span>
+    </a>
+    <nav class="mainnav" id="mainNav" aria-label="التنقل الرئيسي">
+      <a href="#tools">المميزات</a>
+      <a href="#tour">الجولة</a>
+      <a href="#assistant">كيف يعمل</a>
+      <a href="#web">المنصة على الويب</a>
+      <a href="#library">مكتبة التصاميم</a>
+      <a href="#faq">الأسئلة</a>
+    </nav>
+    <div class="hbtns">
+      <a class="btn btn-pri" href="https://terreyoucef-hue.github.io/manassa-chamila-ghloudj-youssef/" target="_blank" rel="noopener">ادخل المنصة</a>
+      <button class="iconbtn" id="themeBtn" aria-label="تبديل الوضع الليلي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <button class="iconbtn burger" id="burgerBtn" aria-label="فتح القائمة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <div class="mnav" id="mnav">
+    <a href="#tools">المميزات</a>
+    <a href="#tour">الجولة</a>
+    <a href="#assistant">كيف يعمل</a>
+    <a href="#web">المنصة على الويب</a>
+    <a href="#library">مكتبة التصاميم</a>
+    <a href="#faq">الأسئلة</a>
+    <a href="https://terreyoucef-hue.github.io/manassa-chamila-ghloudj-youssef/" target="_blank" rel="noopener">ادخل المنصة الشاملة ←</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HERO ================= -->
+<div class="hero">
+  <div class="wrap">
+    <span class="badge"><span class="dot"></span> منصة مجانية ومفتوحة — بلا اشتراك وبلا تفعيل</span>
+    <h1>كل أدوات الأستاذ في منصة واحدة،<br /><span class="hl">من المذكرة إلى كشف النقاط</span></h1>
+    <p class="lead">حضّر مذكراتك بقوالب جاهزة ومساعد ذكي، ابنِ فروضك واختباراتك وصحّحها، تابع الحضور والنقاط والمعدلات، وخطّط سنتك الدراسية كاملة — من هاتفك مباشرة، دون تثبيت أي برنامج.</p>
+    <div class="hero-btns">
+      <a class="btn btn-white" href="https://terreyoucef-hue.github.io/manassa-chamila-ghloudj-youssef/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg> افتح المنصة الشاملة</a>
+      <a class="btn btn-ghost" href="https://terreyoucef-hue.github.io/manassa-dhakia-ghloudj-youssef/" target="_blank" rel="noopener">جرّب المنصة الذكية</a>
+      <button class="btn btn-ghost" id="dlBtn"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5"/><path d="M4 19h16"/></svg> حمّل نسخة HTML</button>
+    </div>
+    <p class="hero-meta">الطور الابتدائي · المتوسط · الثانوي &nbsp;—&nbsp; العربية · Français · English</p>
+    <div class="stats">
+      <div class="stat"><b data-count="15">0</b><span>قالب مذكرة جاهز</span></div>
+      <div class="stat"><b data-count="12">0</b><span>أداة في منصة واحدة</span></div>
+      <div class="stat"><b data-count="3">0</b><span>أطوار تعليمية</span></div>
+      <div class="stat"><b data-count="3">0</b><span>لغات للواجهة والمحتوى</span></div>
+    </div>
+
+    <div class="browser" role="img" aria-label="نموذج لواجهة المنصة: جدول مذكرة بترويسة رسمية ولوحة مساعد ذكي">
+      <div class="bbar"><i class="r"></i><i class="y"></i><i class="g"></i><span class="url">terreyoucef-hue.github.io/manassa-chamila</span></div>
+      <div class="bgrid">
+        <div class="bdoc">
+          <p class="off">الجمهورية الجزائرية الديمقراطية الشعبية<small>وزارة التربية الوطنية — مديرية التربية لولاية خنشلة</small></p>
+          <table class="memo">
+            <tr><th>المادة</th><td>اللغة العربية</td></tr>
+            <tr><th>المستوى</th><td>السنة الخامسة ابتدائي</td></tr>
+            <tr><th>المقطع</th><td>القيم الإنسانية</td></tr>
+            <tr><th>النشاط</th><td>فهم المكتوب — قراءة ومطالعة</td></tr>
+            <tr><th>الكفاءة الختامية</th><td>يقرأ نصوصاً متنوعة ويفهم معانيها ويوظّف مكتسباته</td></tr>
+          </table>
+        </div>
+        <div class="bai">
+          <h4><svg class="ic" viewBox="0 0 24 24" style="width:19px;height:19px"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.4L12 15l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg> المساعد الذكي</h4>
+          <div class="bubble me">ولّد لي وضعية انطلاق وثلاثة أسئلة تدرّج لهذا الدرس</div>
+          <div class="bubble">تمّ إعداد وضعية انطلاق من حياة التلميذ، مع أسئلة متدرجة من الفهم الحرفي إلى الاستنتاج — راجعها ثم احفظها في مذكرتك.</div>
+          <div class="slider-row"><span>سهل</span><input type="range" min="1" max="5" value="3" aria-label="مستوى الصعوبة" /><span>متقدّم</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= TOUR ================= -->
+<section id="tour">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">جولة سريعة</span>
+      <h2>شاهد كيف تسير مذكرتك من الفكرة إلى الورقة</h2>
+      <p>أربع خطوات داخل المنصة نفسها: اختر، ولّد، عدّل، ثم صدّر. تنقّل بين الخطوات لتكتشف كل مرحلة.</p>
+    </div>
+    <div class="tour-steps reveal" role="tablist" aria-label="خطوات الجولة">
+      <button class="tstep on" data-tour="0" role="tab"><span class="n">1</span> اختر المادة والمستوى</button>
+      <button class="tstep" data-tour="1" role="tab"><span class="n">2</span> ولّد بالمساعد الذكي</button>
+      <button class="tstep" data-tour="2" role="tab"><span class="n">3</span> عدّل ولوّن</button>
+      <button class="tstep" data-tour="3" role="tab"><span class="n">4</span> صدّر واطبع</button>
+    </div>
+
+    <div class="tpanel on" data-panel="0">
+      <h3>ابدأ من درسك مباشرة</h3>
+      <p>اختر الطور والمادة والمستوى والمقطع، فتتكيّف القوالب والمحتوى المقترح مع منهاجك تلقائياً.</p>
+      <div class="mock" data-zoom="اختر المادة والمستوى">
+        <div class="chips">
+          <span class="chip sel">السنة الخامسة ابتدائي</span><span class="chip">اللغة العربية</span><span class="chip">المقطع الثالث</span><span class="chip">فهم المكتوب</span><span class="chip">45 دقيقة</span>
+        </div>
+        <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg> انقر للتكبير</span>
+      </div>
+    </div>
+    <div class="tpanel" data-panel="1">
+      <h3>فكرة واحدة تكفي للانطلاق</h3>
+      <p>اكتب عنوان الدرس أو فكرته، واضبط مستوى الصعوبة، فيقترح المساعد وضعية انطلاق وأنشطة وأسئلة متدرجة — وتبقى أنت صاحب القرار قبل أي حفظ.</p>
+      <div class="mock" data-zoom="ولّد بالمساعد الذكي">
+        <div class="rows">
+          <div class="rrow"><span>وضعية الانطلاق</span><b>من حياة التلميذ اليومية</b></div>
+          <div class="rrow"><span>الأنشطة</span><b>قراءة · مناقشة · تطبيق</b></div>
+          <div class="rrow"><span>مستوى الصعوبة</span><b>متوسط — قابل للضبط</b></div>
+        </div>
+        <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg> انقر للتكبير</span>
+      </div>
+    </div>
+    <div class="tpanel" data-panel="2">
+      <h3>محرّك وقوالب بين يديك</h3>
+      <p>عدّل كل سطر في محرّر كامل، بدّل القالب والألوان والخطوط، وراقب النتيجة في معاينة حية بصيغة A4 قبل الحفظ.</p>
+      <div class="mock" data-zoom="عدّل ولوّن">
+        <div class="chips">
+          <span class="chip sel">قالب رسمي</span><span class="chip">إطار مزخرف</span><span class="chip">أزرق</span><span class="chip">أخضر</span><span class="chip">خط Cairo</span><span class="chip">معاينة A4</span>
+        </div>
+        <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg> انقر للتكبير</span>
+      </div>
+    </div>
+    <div class="tpanel" data-panel="3">
+      <h3>تصدير جاهز للطباعة والتعديل</h3>
+      <p>احفظ مذكرتك في مكتبتك، وصدّرها Word قابلاً للتعديل أو PDF نظيفاً للطباعة، مع نسخة احتياطية تحفظ عملك كاملاً.</p>
+      <div class="mock" data-zoom="صدّر واطبع">
+        <div class="chips">
+          <span class="chip sel">Word قابل للتعديل</span><span class="chip">PDF للطباعة</span><span class="chip">حفظ في «مذكراتي»</span><span class="chip">نسخة احتياطية</span>
+        </div>
+        <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg> انقر للتكبير</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TOOLS ================= -->
+<section id="tools" class="soft">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">المميزات</span>
+      <h2>اثنتا عشرة أداة تغطي يوم الأستاذ كاملاً</h2>
+      <p>من تحضير الدرس صباحاً إلى تحليل النتائج نهاية الفصل، كل شيء في مكان واحد وبنفس البيانات.</p>
+    </div>
+
+    <div class="tgroup reveal">
+      <h3><span class="gd"><svg class="ic" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4H6.5A2.5 2.5 0 0 0 4 6.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span> التحضير والتدريس</h3>
+      <div class="cards">
+        <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 13h6M9 17h6"/></svg></span><h3>مذكرات الدروس</h3><p>مذكرات كاملة بالترويسة الرسمية ومراحل الدرس، في 15 قالباً جاهزاً للتحرير والطباعة.</p></article>
+        <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.4L12 15l-1.9-4.6L5.5 9l4.6-1.4z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg></span><h3>المساعد الذكي</h3><p>يولّد وضعيات الانطلاق والأنشطة والأسئلة من فكرة الدرس، مع سلّم صعوبة تضبطه بنفسك.</p></article>
+        <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/></svg></span><h3>التحليل القبلي</h3><p>شخّص مكتسبات تلاميذك قبل الانطلاق، وتابع مؤشرات الكفاءة عبر المقطع كاملاً.</p></article>
+        <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>المخطط السنوي</h3><p>وزّع المقاطع والدروس على أسابيع السنة مع العطل والمناسبات، ولا يفوتك أي تاريخ.</p></article>
+        <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><path d="M8 7.5 20 19M8 16.5 20 5"/></svg></span><h3>صانع القصاصات</h3><p>حوّل أي نشاط إلى قصاصات توزَّع على التلاميذ، مرتّبة على ورقة A4 جاهزة للقصّ.</p></article>
+      </div>
+    </div>
+
+    <div class="tgroup reveal">
+      <h3><span class="gd"><svg class="ic" viewBox="0 0 24 24"><path d="M9 11l3 3 8-8"/><path d="M21 12v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h11"/></svg></span> التقويم والامتحانات</h3>
+      <div class="cards">
+        <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span><h3>الفروض والاختبارات</h3><p>ابنِ مواضيعك بسلّم تنقيط واضح، مع فحص آلي يوازن بين التمارين والنقاط قبل الطباعة.</p></article>
+        <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3.5 6l1 1 2-2M3.5 12l1 1 2-2M3.5 18l1 1 2-2"/></svg></span><h3>سجل النقاط والمعدلات</h3><p>تقويم مستمر واختبارات ومعدلات تُحسب لحظياً، مع لوحات شرف وقوائم دعم جاهزة.</p></article>
+        <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><path d="M3 8V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2"/><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M12 12v3"/></svg></span><h3>التصحيح الذكي</h3><p>صوّر ورقة الإجابة فيقرأها المساعد ويقترح العلامة بتعليل «القلم الأحمر»، ولا يُحفظ شيء قبل مراجعتك.</p></article>
+      </div>
+    </div>
+
+    <div class="tgroup reveal">
+      <h3><span class="gd"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span> التخطيط والتنظيم</h3>
+      <div class="cards">
+        <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></span><h3>الحضور والغياب</h3><p>سجّل حضور قسمك بأربع حالات ملوّنة وحفظ سريع، مع عدّادات فورية وتنبيهات للمتغيبين.</p></article>
+        <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="8" height="6" rx="1.5"/><rect x="13" y="14" width="8" height="6" rx="1.5"/></svg></span><h3>مخطط الجلوس</h3><p>رتّب طاولات قسمك مثنى مثنى، مع استنتاج تلقائي للجنس وتجاوز يدوي متى احتجته.</p></article>
+        <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9.5 13.5 8 21l4-2.2L16 21l-1.5-7.5"/></svg></span><h3>الشهادات والتحليلات</h3><p>شهادات تقدير واستدعاءات دعم جاهزة، وتقارير تحليل نتائج بالترويسة الرسمية.</p></article>
+        <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-4.5-4.5L6 21"/></svg></span><h3>مكتبة التصاميم</h3><p>أشكال ورسوم منهجية أصلية جاهزة للإدراج في مذكراتك واختباراتك وقصاصاتك.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DETAILS 01–08 ================= -->
+<section id="details" style="padding-top:30px">
+  <div class="wrap">
+
+    <div class="detail reveal">
+      <div>
+        <span class="num">01</span>
+        <span class="sec-tag">المذكرات والمساعد الذكي</span>
+        <h2>مذكرة كاملة من فكرة واحدة</h2>
+        <p>اكتب عنوان الدرس، فيبني المساعد هيكل المذكرة كاملاً: وضعية انطلاق، بناء تعلّمات، أسئلة متدرجة وتقويم ختامي — ثم تراجع وتعدّل قبل الحفظ.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> توليد من فكرة أو عنوان درس فقط</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> سلّم صعوبة من الأسهل إلى المتقدّم</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> لا يُحفظ أي محتوى قبل مراجعتك واعتمادك</li>
+        </ul>
+      </div>
+      <div class="mock" data-zoom="المذكرات والمساعد الذكي">
+        <div class="rows">
+          <div class="rrow"><span>وضعية الانطلاق</span><b>جاهزة</b></div>
+          <div class="rrow"><span>بناء التعلّمات</span><b>3 أنشطة متسلسلة</b></div>
+          <div class="rrow"><span>الأسئلة</span><b>متدرجة من الفهم إلى الاستنتاج</b></div>
+          <div class="rrow"><span>التقويم الختامي</span><b>مرفق بسلّم تقدير</b></div>
+        </div>
+        <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg> انقر للتكبير</span>
+      </div>
+    </div>
+
+    <div class="detail reveal">
+      <div class="mock" data-zoom="القوالب والألوان">
+        <div class="chips" id="tplPreview">
+          <span class="chip sel">رسمي</span><span class="chip">كلاسيكي</span><span class="chip">ملوّن</span><span class="chip">مبسّط</span><span class="chip">إطار مزخرف</span><span class="chip">Lesson plan</span>
+        </div>
+        <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg> انقر للتكبير</span>
+      </div>
+      <div>
+        <span class="num">02</span>
+        <span class="sec-tag">القوالب والألوان</span>
+        <h2>15 قالباً يليق كلٌّ منها بطورك</h2>
+        <p>قوالب مصممة بعناية لكل طور ومادة، بألوان قابلة للتبديل وخطوط عربية واضحة — جرّب تصفية القوالب حسب الطور:</p>
+        <div class="tpl-filter" id="tplFilter">
+          <button class="on" data-phase="all">الكل</button>
+          <button data-phase="prim">ابتدائي</button>
+          <button data-phase="mid">متوسط</button>
+          <button data-phase="sec">ثانوي</button>
+        </div>
+        <div class="tpl-pills" id="tplPills">
+          <span class="chip" data-ph="prim mid sec">رسمي</span>
+          <span class="chip" data-ph="prim mid sec">كلاسيكي</span>
+          <span class="chip" data-ph="prim">ملوّن مرح</span>
+          <span class="chip" data-ph="prim mid">مبسّط</span>
+          <span class="chip" data-ph="prim mid sec">إطار مزخرف</span>
+          <span class="chip" data-ph="mid sec">أكاديمي</span>
+          <span class="chip" data-ph="sec">بحثي</span>
+          <span class="chip" data-ph="mid sec">Lesson plan</span>
+          <span class="chip" data-ph="prim">بطاقات مصوّرة</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="detail reveal">
+      <div>
+        <span class="num">03</span>
+        <span class="sec-tag">التحليل القبلي</span>
+        <h2>اعرف نقطة انطلاق تلاميذك قبل أن تبدأ</h2>
+        <p>قيّم المكتسبات القبلية لكل تلميذ، فتتحول النتائج إلى مؤشرات كفاءة واضحة توجّه تخطيطك للمقطع كاملاً.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> شبكة تقييم جاهزة لكل مقطع</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> مؤشرات كفاءة بصرية فورية</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> قوائم دعم ومعالجة تلقائية</li>
+        </ul>
+      </div>
+      <div class="mock" data-zoom="التحليل القبلي ومؤشرات الكفاءة">
+        <div class="rows">
+          <div><div class="rrow" style="margin-bottom:7px"><span>القراءة الجهرية</span><b>82%</b></div><div class="bar"><i style="width:82%"></i></div></div>
+          <div><div class="rrow" style="margin-bottom:7px"><span>فهم المسموع</span><b>68%</b></div><div class="bar"><i style="width:68%"></i></div></div>
+          <div><div class="rrow" style="margin-bottom:7px"><span>الإنتاج الكتابي</span><b>54%</b></div><div class="bar"><i style="width:54%"></i></div></div>
+        </div>
+        <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg> انقر للتكبير</span>
+      </div>
+    </div>
+
+    <div class="detail reveal">
+      <div class="mock" data-zoom="محتوى على قدر الطور والمستوى">
+        <div class="chips">
+          <span class="chip sel">ابتدائي: 5 سنوات</span><span class="chip">متوسط: 4 سنوات</span><span class="chip">ثانوي: 3 سنوات</span><span class="chip">9 مواد ابتدائي</span><span class="chip">BEM</span><span class="chip">BAC</span>
+        </div>
+        <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg> انقر للتكبير</span>
+      </div>
+      <div>
+        <span class="num">04</span>
+        <span class="sec-tag">الطور والمستوى</span>
+        <h2>محتوى مضبوط على منهاج كل طور</h2>
+        <p>لكل طور سنواته ومواده وكفاءاته الخاصة: الابتدائي بسنواته الخمس، والمتوسط بأربع سنوات نحو شهادة التعليم المتوسط، والثانوي بثلاث سنوات نحو البكالوريا.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> مواد وكفاءات رسمية لكل مستوى</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> صياغة وأمثلة تناسب عمر التلميذ</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="detail reveal">
+      <div>
+        <span class="num">05</span>
+        <span class="sec-tag">الاختبارات والفروض</span>
+        <h2>موضوع متوازن… وتصحيح أسرع</h2>
+        <p>ابنِ فرضك أو اختبارك بتمارين متدرجة وسلّم تنقيط معلن، ودع الفحص الآلي يتحقق من توازن النقاط قبل أن تطبع ورقة واحدة.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> سلّم تنقيط لكل تمرين وسؤال</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> فحص آلي لمجموع النقاط والتدرّج</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> تصحيح ذكي مقترح… واعتمادك أنت شرط الحفظ</li>
+        </ul>
+      </div>
+      <div class="mock" data-zoom="الاختبارات والفروض والتصحيح">
+        <div class="rows">
+          <div class="rrow"><span>التمرين الأول</span><b>06 نقاط ✓ متوازن</b></div>
+          <div class="rrow"><span>التمرين الثاني</span><b>06 نقاط ✓ متوازن</b></div>
+          <div class="rrow"><span>الوضعية الإدماجية</span><b>08 نقاط ✓ متوازن</b></div>
+          <div class="rrow"><span>المجموع</span><b>20 / 20</b></div>
+        </div>
+        <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg> انقر للتكبير</span>
+      </div>
+    </div>
+
+    <div class="detail reveal">
+      <div class="mock" data-zoom="صانع القصاصات على A4">
+        <div class="chips">
+          <span class="chip sel">8 قصاصات في الورقة</span><span class="chip">خطوط قصّ مرشدة</span><span class="chip">اسم التلميذ على كل قصاصة</span><span class="chip">تكرار تلقائي بعدد القسم</span>
+        </div>
+        <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg> انقر للتكبير</span>
+      </div>
+      <div>
+        <span class="num">06</span>
+        <span class="sec-tag">صانع القصاصات</span>
+        <h2>أنشطة فردية على ورقة A4 واحدة</h2>
+        <p>حوّل التمارين القصيرة إلى قصاصات أنيقة بخطوط قصّ مرشدة، تتكرر تلقائياً بعدد تلاميذ قسمك — اطبع وقصّ ووزّع.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> ترتيب تلقائي على صفحة A4</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> نسخة باسم كل تلميذ إن أردت</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="detail reveal">
+      <div>
+        <span class="num">07</span>
+        <span class="sec-tag">المخطط السنوي</span>
+        <h2>سنتك الدراسية مرسومة أسبوعاً بأسبوع</h2>
+        <p>وزّع المقاطع على الأسابيع مع احتساب العطل والمناسبات الوطنية والدينية، وتابع نسبة تقدّمك بلمحة واحدة.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> تواريخ وعطل مدمجة في التخطيط</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> مقارنة فورية بين المخطط والمنجز</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> تعديل بالسحب عند أي طارئ</li>
+        </ul>
+      </div>
+      <div class="mock" data-zoom="المخطط السنوي بالتواريخ والعطل">
+        <div class="rows">
+          <div class="rrow"><span>المقطع الأول</span><b>منجز 100%</b></div>
+          <div class="rrow"><span>المقطع الثاني</span><b>جارٍ — 60%</b></div>
+          <div class="rrow"><span>عطلة الشتاء</span><b>محسوبة في التوزيع</b></div>
+        </div>
+        <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg> انقر للتكبير</span>
+      </div>
+    </div>
+
+    <div class="detail reveal">
+      <div class="mock" data-zoom="مكتبة التصاميم">
+        <div class="chips">
+          <span class="chip sel">رياضيات</span><span class="chip">فيزياء</span><span class="chip">علوم طبيعية</span><span class="chip">تكبير وطباعة</span><span class="chip">إدراج مباشر</span>
+        </div>
+        <span class="zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg> انقر للتكبير</span>
+      </div>
+      <div>
+        <span class="num">08</span>
+        <span class="sec-tag">مكتبة التصاميم</span>
+        <h2>رسوم منهجية جاهزة للإدراج<span class="newtag">جديد</span></h2>
+        <p>أشكال هندسية ودوائر كهربائية ورسوم علوم طبيعية مرسومة أصلاً لهذه المنصة، تدرجها في مذكرتك أو اختبارك بنقرة واحدة.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> رسوم نظيفة قابلة للتكبير والطباعة</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> مصنّفة حسب المادة والسنة — جرّبها في الأسفل</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= EXPORT ================= -->
+<section id="export" class="soft">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">التصدير والحفظ</span>
+      <h2>عملك يخرج معك بأي صيغة تحتاجها</h2>
+      <p>وثائق قابلة للتعديل، وملفات جاهزة للطباعة، ونسخ احتياطية تحفظ كل شيء.</p>
+    </div>
+    <div class="cards reveal" style="grid-template-columns:repeat(auto-fill,minmax(300px,1fr))">
+      <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg></span><h3>Word قابل للتعديل</h3><p>صدّر مذكراتك واختباراتك بصيغة Word وواصل تعديلها أينما كنت، بنفس التنسيق.</p></article>
+      <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M6 14h12v7H6z"/></svg></span><h3>PDF وطباعة مباشرة</h3><p>ملفات PDF نظيفة بصيغة A4، أو طباعة مباشرة من المتصفح بلا أي برنامج وسيط.</p></article>
+      <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><h3>مذكراتي واختباراتي</h3><p>مكتبتان شخصيتان تحفظان كل ما أنجزته، مصنّفاً حسب المادة والفصل والسنة.</p></article>
+      <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5V12c0 1.7 3.6 3 8 3s8-1.3 8-3V5.5"/><path d="M4 12v6.5c0 1.7 3.6 3 8 3s8-1.3 8-3V12"/></svg></span><h3>نسخ احتياطي كامل</h3><p>نزّل نسخة من كل بياناتك في ملف واحد، واستعدها على أي جهاز متى احتجتها.</p></article>
+      <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></span><h3>ثلاث لغات</h3><p>واجهة ومحتوى بالعربية والفرنسية والإنجليزية، لمذكرات اللغات ودروسها الخاصة.</p></article>
+      <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></span><h3>الوضع الداكن</h3><p>اعمل ليلاً براحة لعينيك: وضع داكن كامل يتبع اختيارك أو إعدادات جهازك.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ASSISTANT ================= -->
+<section id="assistant">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">كيف يعمل</span>
+      <h2>المساعد الذكي في أربع خطوات</h2>
+      <p>من فكرة الدرس إلى وثيقة معتمدة منك، في دقائق معدودة.</p>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><span class="sn">1</span><h3>اكتب فكرتك</h3><p>عنوان الدرس أو فكرته في سطر واحد يكفي للانطلاق.</p></div>
+      <div class="step"><span class="sn">2</span><h3>اضبط الصعوبة</h3><p>حرّك سلّم الصعوبة واختر المكوّنات التي تريدها.</p></div>
+      <div class="step"><span class="sn">3</span><h3>راجع وعدّل</h3><p>اقرأ المقترح كاملاً وعدّل أي سطر قبل الاعتماد.</p></div>
+      <div class="step"><span class="sn">4</span><h3>احفظ وصدّر</h3><p>اعتمد بنفسك، ثم احفظ في مكتبتك أو صدّر واطبع.</p></div>
+    </div>
+    <div class="reassure reveal">
+      <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h3>مفتاحك يبقى على جهازك</h3><p>مفتاح الذكاء الاصطناعي الخاص بك يُحفظ على جهازك فقط ولا يغادره إلى أي خادم آخر.</p></article>
+      <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4.5"/></svg></span><h3>لا حفظ قبل مراجعتك</h3><p>كل ما يقترحه المساعد يبقى مسودة أمامك؛ لا يدخل مكتبتك إلا باعتمادك الصريح.</p></article>
+      <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span><h3>ويدوياً متى شئت</h3><p>كل أداة تعمل يدوياً بالكامل؛ الذكاء مسرّع اختياري، وليس شرطاً لأي عمل.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WEB PLATFORM ================= -->
+<section id="web" class="soft">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">المنصة على الويب</span>
+      <h2>افتح الرابط وابدأ — بلا حسابات معقّدة ولا أقفال</h2>
+      <p>لا تنزيل، لا تثبيت، لا اشتراك، لا مفتاح تفعيل: المنصة تعمل في متصفح هاتفك مباشرة، وتبقى مفتوحة لك دائماً.</p>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><span class="sn">1</span><h3>افتح الرابط</h3><p>من أي متصفح حديث على هاتفك أو لوحيك أو حاسوبك.</p></div>
+      <div class="step"><span class="sn">2</span><h3>ادخل مباشرة</h3><p>دخول ضيف فوري، أو حساب محلي اختياري على جهازك.</p></div>
+      <div class="step"><span class="sn">3</span><h3>ابدأ العمل</h3><p>كل الأقسام مفتوحة منذ أول دخول، بلا أي قفل.</p></div>
+      <div class="step"><span class="sn">4</span><h3>احفظ نسختك</h3><p>نزّل نسخة احتياطية من بياناتك متى أردت.</p></div>
+    </div>
+    <div class="reassure reveal">
+      <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span><h3>مجانية بالكامل</h3><p>كل الأقسام والأدوات مفتوحة، اليوم وغداً — بلا باقات ولا دفع.</p></article>
+      <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8 20 3M17 5l3 3M14 8l2.5 2.5"/></svg></span><h3>بلا مفتاح تفعيل</h3><p>لا أكواد، لا رسائل تفعيل، لا انتظار: تفتح المنصة فتعمل.</p></article>
+      <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span><h3>بياناتك على جهازك</h3><p>أقسامك وتلاميذك ونقاطك محفوظة محلياً، وتخرج بنسخة احتياطية وقتما تشاء.</p></article>
+    </div>
+    <div style="text-align:center;margin-top:36px" class="reveal">
+      <a class="btn btn-pri" href="https://terreyoucef-hue.github.io/manassa-chamila-ghloudj-youssef/" target="_blank" rel="noopener">المنصة الشاملة</a>
+      <a class="btn btn-sec" href="https://terreyoucef-hue.github.io/manassa-imtihanat-raqmana-ghloudj-youssef/" target="_blank" rel="noopener">منصة الامتحانات والرقمنة</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LIBRARY ================= -->
+<section id="library">
+  <div class="wrap">
+    <div class="sec-head reveal" style="margin-bottom:14px">
+      <span class="sec-tag">مكتبة التصاميم</span>
+      <h2>رسوم منهجية مرسومة أصلاً لهذه المنصة</h2>
+      <p>مواضيع قياسية من المناهج: هندسة وقياس في الرياضيات، دوائر وبصريات في الفيزياء، وكائنات ودورات في العلوم الطبيعية. انقر أي شكل لتكبيره.</p>
+    </div>
+    <div class="lib-nums reveal">
+      <div><b>12</b><span>شكلاً أصلياً في هذه النسخة</span></div>
+      <div><b>3</b><span>مواد: رياضيات · فيزياء · علوم طبيعية</span></div>
+    </div>
+    <div class="lib-filter reveal" id="libFilter">
+      <button class="on" data-sub="all">الكل</button>
+      <button data-sub="math">رياضيات</button>
+      <button data-sub="phys">فيزياء</button>
+      <button data-sub="sci">علوم طبيعية</button>
+    </div>
+    <div class="libgrid reveal" id="libGrid">
+      <button class="libcard" data-sub="math" data-title="المثلث القائم الزاوية">
+        <span class="art"><svg viewBox="0 0 120 90"><path d="M20 75 L20 20 L100 75 Z" fill="#EFF6FF" stroke="#0067C0" stroke-width="2.5"/><path d="M20 62 h13 v13" fill="none" stroke="#0067C0" stroke-width="2"/><text x="30" y="45" font-size="12" fill="#0F172A" font-weight="700">أ</text><text x="88" y="68" font-size="12" fill="#0F172A" font-weight="700">ب</text><text x="14" y="88" font-size="12" fill="#0F172A" font-weight="700">ج</text></svg></span>
+        <span class="lb"><h3>المثلث القائم الزاوية</h3><p>رياضيات · السنة الخامسة</p></span>
+      </button>
+      <button class="libcard" data-sub="math" data-title="الدائرة والقطر ونصف القطر">
+        <span class="art"><svg viewBox="0 0 120 90"><circle cx="60" cy="45" r="32" fill="#EFF6FF" stroke="#0067C0" stroke-width="2.5"/><path d="M28 45 H92 M60 45 L84 22" stroke="#0067C0" stroke-width="2"/><circle cx="60" cy="45" r="3.5" fill="#0067C0"/><text x="56" y="62" font-size="12" fill="#0F172A" font-weight="700">م</text></svg></span>
+        <span class="lb"><h3>الدائرة والقطر ونصف القطر</h3><p>رياضيات · السنة الرابعة</p></span>
+      </button>
+      <button class="libcard" data-sub="math" data-title="الكسور على شكل دائرة مقسّمة">
+        <span class="art"><svg viewBox="0 0 120 90"><circle cx="60" cy="45" r="32" fill="#fff" stroke="#0067C0" stroke-width="2.5"/><path d="M60 45 L60 13 A32 32 0 0 1 92 45 Z" fill="#DBEAFE"/><path d="M60 45 L92 45 A32 32 0 0 1 60 77 Z" fill="#93C5FD"/><path d="M60 13 V77 M28 45 H92" stroke="#0067C0" stroke-width="1.6"/></svg></span>
+        <span class="lb"><h3>الكسور: أرباع الدائرة</h3><p>رياضيات · السنة الخامسة</p></span>
+      </button>
+      <button class="libcard" data-sub="math" data-title="خط الأعداد والكسور العشرية">
+        <span class="art"><svg viewBox="0 0 120 90"><path d="M12 55 H104 M104 55 l-7-4 M104 55 l-7 4" stroke="#0067C0" stroke-width="2.5" fill="none"/><path d="M24 49 v12 M48 49 v12 M72 49 v12 M96 49 v12" stroke="#0067C0" stroke-width="2"/><circle cx="60" cy="55" r="4.5" fill="#F59E0B"/><text x="18" y="38" font-size="12" fill="#0F172A" font-weight="700">0</text><text x="43" y="38" font-size="12" fill="#0F172A" font-weight="700">0,5</text><text x="68" y="38" font-size="12" fill="#0F172A" font-weight="700">1</text><text x="52" y="80" font-size="11" fill="#B45309" font-weight="700">0,75</text></svg></span>
+        <span class="lb"><h3>خط الأعداد والكسور العشرية</h3><p>رياضيات · السنة الخامسة</p></span>
+      </button>
+      <button class="libcard" data-sub="phys" data-title="دارة كهربائية بسيطة">
+        <span class="art"><svg viewBox="0 0 120 90"><rect x="22" y="22" width="76" height="46" fill="none" stroke="#0067C0" stroke-width="2.5"/><rect x="52" y="16" width="16" height="12" fill="#fff" stroke="#0067C0" stroke-width="2"/><path d="M56 19v6 M64 19v6" stroke="#0067C0" stroke-width="2"/><circle cx="60" cy="68" r="8" fill="#FFE699" stroke="#B45309" stroke-width="2"/><path d="M55 63 l10 10 M65 63 l-10 10" stroke="#B45309" stroke-width="1.8"/></svg></span>
+        <span class="lb"><h3>دارة كهربائية بسيطة</h3><p>فيزياء · السنة الأولى متوسط</p></span>
+      </button>
+      <button class="libcard" data-sub="phys" data-title="العدسة المحدبة والمحور البصري">
+        <span class="art"><svg viewBox="0 0 120 90"><path d="M8 45 H112" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="5 4"/><path d="M60 12 C70 28 70 62 60 78 C50 62 50 28 60 12Z" fill="#DBEAFE" stroke="#0067C0" stroke-width="2.2"/><path d="M16 30 H54 L78 45" stroke="#F59E0B" stroke-width="2" fill="none"/><circle cx="86" cy="45" r="3" fill="#0067C0"/><text x="80" y="34" font-size="11" fill="#0F172A" font-weight="700">بؤرة</text></svg></span>
+        <span class="lb"><h3>العدسة المحدبة والمحور البصري</h3><p>فيزياء · السنة الثانية متوسط</p></span>
+      </button>
+      <button class="libcard" data-sub="phys" data-title="القوى واتجاهاتها">
+        <span class="art"><svg viewBox="0 0 120 90"><rect x="42" y="38" width="36" height="24" rx="3" fill="#EFF6FF" stroke="#0067C0" stroke-width="2.2"/><path d="M42 50 H16 M16 50 l7-5 M16 50 l7 5" stroke="#DC2626" stroke-width="2.4" fill="none"/><path d="M78 50 H104 M104 50 l-7-5 M104 50 l-7 5" stroke="#16A34A" stroke-width="2.4" fill="none"/><path d="M60 38 V16 M60 16 l-5 7 M60 16 l5 7" stroke="#0067C0" stroke-width="2.4" fill="none"/></svg></span>
+        <span class="lb"><h3>القوى واتجاهاتها</h3><p>فيزياء · السنة الأولى متوسط</p></span>
+      </button>
+      <button class="libcard" data-sub="phys" data-title="الموجة الطولية والمستعرضة">
+        <span class="art"><svg viewBox="0 0 120 90"><path d="M8 40 Q23 12 38 40 T68 40 T98 40" fill="none" stroke="#0067C0" stroke-width="2.5"/><path d="M8 70 h8 M24 70 h4 M34 70 h10 M52 70 h4 M62 70 h10 M80 70 h4 M90 70 h12" stroke="#16A34A" stroke-width="3"/></svg></span>
+        <span class="lb"><h3>الأمواج: مستعرضة وطولية</h3><p>فيزياء · السنة الثانية متوسط</p></span>
+      </button>
+      <button class="libcard" data-sub="sci" data-title="الورقة والتركيب الضوئي">
+        <span class="art"><svg viewBox="0 0 120 90"><path d="M60 80 C30 62 22 34 30 12 C58 16 84 34 86 62 C76 74 66 78 60 80Z" fill="#DCFCE7" stroke="#16A34A" stroke-width="2.4"/><path d="M60 80 C56 54 46 34 34 18" fill="none" stroke="#16A34A" stroke-width="1.8"/><circle cx="96" cy="18" r="8" fill="#FFE699" stroke="#B45309" stroke-width="2"/></svg></span>
+        <span class="lb"><h3>الورقة والتركيب الضوئي</h3><p>علوم طبيعية · السنة الرابعة</p></span>
+      </button>
+      <button class="libcard" data-sub="sci" data-title="الخلية النباتية">
+        <span class="art"><svg viewBox="0 0 120 90"><rect x="18" y="16" width="84" height="58" rx="16" fill="#F0FDF4" stroke="#16A34A" stroke-width="2.4"/><circle cx="58" cy="45" r="11" fill="#BBF7D0" stroke="#16A34A" stroke-width="2"/><ellipse cx="82" cy="30" rx="9" ry="5" fill="#86EFAC"/><ellipse cx="36" cy="60" rx="10" ry="5" fill="#A7F3D0"/><circle cx="40" cy="32" r="3" fill="#16A34A"/><circle cx="84" cy="60" r="3" fill="#16A34A"/></svg></span>
+        <span class="lb"><h3>الخلية النباتية</h3><p>علوم طبيعية · السنة الأولى متوسط</p></span>
+      </button>
+      <button class="libcard" data-sub="sci" data-title="دورة الماء في الطبيعة">
+        <span class="art"><svg viewBox="0 0 120 90"><path d="M14 74 L44 44 L62 62 L76 50 L106 74 Z" fill="#EFF6FF" stroke="#0067C0" stroke-width="2.2"/><ellipse cx="42" cy="22" rx="16" ry="8" fill="#DBEAFE" stroke="#0067C0" stroke-width="1.8"/><path d="M42 32 v10 M40 38 l2 4 2-4" stroke="#0067C0" stroke-width="2" fill="none"/><path d="M78 34 C84 26 90 30 88 38 C96 36 100 44 94 48" fill="none" stroke="#F59E0B" stroke-width="2.2"/><path d="M92 46 l4 6 M96 52 l-4-2" stroke="#F59E0B" stroke-width="2"/></svg></span>
+        <span class="lb"><h3>دورة الماء في الطبيعة</h3><p>علوم طبيعية · السنة الثالثة</p></span>
+      </button>
+      <button class="libcard" data-sub="sci" data-title="الزهرة وأجزاؤها">
+        <span class="art"><svg viewBox="0 0 120 90"><path d="M60 44 C48 30 50 16 60 10 C70 16 72 30 60 44Z" fill="#FCE7F3" stroke="#DB2777" stroke-width="2"/><path d="M60 44 C44 40 36 28 40 16 C54 16 62 28 60 44Z" fill="#FBCFE8" stroke="#DB2777" stroke-width="2"/><path d="M60 44 C76 40 84 28 80 16 C66 16 58 28 60 44Z" fill="#FBCFE8" stroke="#DB2777" stroke-width="2"/><circle cx="60" cy="44" r="6" fill="#FFE699" stroke="#B45309" stroke-width="2"/><path d="M60 50 V80 M60 66 C50 62 44 64 40 70 C48 74 56 72 60 66Z" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.8"/></svg></span>
+        <span class="lb"><h3>الزهرة وأجزاؤها</h3><p>علوم طبيعية · السنة الثانية</p></span>
+      </button>
+    </div>
+    <p style="text-align:center;margin-top:26px" class="reveal">هذه نماذج من المكتبة داخل المنصة — تُدرج في المذكرات والاختبارات والقصاصات بنقرة واحدة.</p>
+    <div style="text-align:center;margin-top:16px" class="reveal">
+      <a class="btn btn-pri" href="https://terreyoucef-hue.github.io/manassa-chamila-ghloudj-youssef/" target="_blank" rel="noopener">افتح المنصة الشاملة</a>
+      <a class="btn btn-sec" href="#faq">أسئلة حول المكتبة</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq" class="faqsec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-tag">الأسئلة الشائعة</span>
+      <h2>كل ما تريد معرفته قبل أن تبدأ</h2>
+    </div>
+    <div class="faq reveal">
+      <div class="fitem"><button class="q">هل المنصة مجانية فعلاً؟<span class="pm">+</span></button><div class="a">نعم، مجانية بالكامل: كل الأقسام والأدوات مفتوحة بلا اشتراك وبلا دفع وبلا فترات تجريبية تنتهي.</div></div>
+      <div class="fitem"><button class="q">هل أحتاج إلى حساب أو مفتاح تفعيل للدخول؟<span class="pm">+</span></button><div class="a">لا. تدخل كضيف فوراً وتعمل مباشرة، ويمكنك اختيارياً إنشاء حساب محلي على جهازك لحفظ أقسامك — ولا يوجد أي مفتاح تفعيل أو قفل من أي نوع.</div></div>
+      <div class="fitem"><button class="q">على أي أجهزة تعمل المنصة؟<span class="pm">+</span></button><div class="a">تعمل في أي متصفح حديث: هاتف أندرويد أو آيفون، لوحي، أو حاسوب — دون تثبيت أي برنامج، وبتصميم يتكيّف مع شاشتك.</div></div>
+      <div class="fitem"><button class="q">هل تعمل دون اتصال بالإنترنت؟<span class="pm">+</span></button><div class="a">نعم في أقسامها المحلية: بعد فتح المنصة أو تحميل نسخة HTML منها، تعمل المذكرات والسجلات والتصدير دون اتصال. أما توليد المساعد الذكي فيحتاج إلى الإنترنت لأنه يتصل بخدمة الذكاء.</div></div>
+      <div class="fitem"><button class="q">كيف يعمل المساعد الذكي؟ وهل أحتاج مفتاحاً خاصاً؟<span class="pm">+</span></button><div class="a">المساعد يعمل بمفتاح Gemini الخاص بك، تضعه بنفسك في الإعدادات فيبقى محفوظاً على جهازك فقط. بدونه تعمل كل الأدوات يدوياً بشكل كامل.</div></div>
+      <div class="fitem"><button class="q">هل يُحفظ ما يولّده الذكاء تلقائياً؟<span class="pm">+</span></button><div class="a">أبداً. كل مقترح يبقى مسودة أمامك للمراجعة والتعديل، ولا يدخل مكتبتك أو سجلاتك إلا بعد اعتمادك الصريح له.</div></div>
+      <div class="fitem"><button class="q">ما القوالب المتوفرة للمذكرات؟<span class="pm">+</span></button><div class="a">15 قالباً بأسماء عامة واضحة — رسمي، كلاسيكي، ملوّن، مبسّط، إطار مزخرف، Lesson plan وغيرها — مصنّفة حسب الطور، مع ألوان وخطوط قابلة للتبديل.</div></div>
+      <div class="fitem"><button class="q">هل أستطيع تعديل المذكرة بعد توليدها؟<span class="pm">+</span></button><div class="a">نعم، في محرّر كامل: عدّل أي سطر، بدّل القالب والألوان، ثم صدّر Word قابلاً للتعديل أو PDF جاهزاً للطباعة، مع معاينة A4 حية قبل الحفظ.</div></div>
+      <div class="fitem"><button class="q">ماذا عن مذكراتي ووثائقي القديمة؟<span class="pm">+</span></button><div class="a">تبقى ملفاتك كما هي على جهازك؛ المنصة تصدّر بصيغ قياسية (Word وPDF وإكسل) فتظل وثائقك قابلة للفتح والتعديل في أي وقت وبأي برنامج.</div></div>
+      <div class="fitem"><button class="q">ما مكتبة التصاميم؟ وكم شكلاً تضم؟<span class="pm">+</span></button><div class="a">رسوم منهجية أصلية — هندسة وقياس، دوائر كهربائية وبصريات، كائنات ودورات طبيعية — تضم هذه النسخة 12 شكلاً مصنّفاً حسب المادة والسنة، قابلاً للتكبير والإدراج في مذكراتك واختباراتك.</div></div>
+      <div class="fitem"><button class="q">أي أطوار ومواد تغطيها المنصة؟<span class="pm">+</span></button><div class="a">الأطوار الثلاثة: الابتدائي بخمس سنوات وتسع مواد، والمتوسط بأربع سنوات نحو شهادة التعليم المتوسط، والثانوي بثلاث سنوات نحو البكالوريا — بالعربية والفرنسية والإنجليزية.</div></div>
+      <div class="fitem"><button class="q">أين تُحفظ بياناتي؟ وهل توجد نسخة احتياطية؟<span class="pm">+</span></button><div class="a">بياناتك محفوظة على جهازك أنت، لا على خوادم خارجية. وفي أي وقت تستطيع تنزيل نسخة احتياطية كاملة في ملف واحد واستعادتها على جهاز آخر.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="cta">
+  <div class="wrap reveal">
+    <h2>منصّتك جاهزة… افتحها من هاتفك الآن</h2>
+    <p>مذكرات واختبارات وسجلات ومكتبة تصاميم ومساعد ذكي — مجاناً، ودون حساب معقّد أو تفعيل.</p>
+    <div class="hero-btns">
+      <a class="btn btn-white" href="https://terreyoucef-hue.github.io/manassa-chamila-ghloudj-youssef/" target="_blank" rel="noopener">افتح المنصة الشاملة</a>
+      <a class="btn btn-ghost" href="https://terreyoucef-hue.github.io/manassa-dhakia-ghloudj-youssef/" target="_blank" rel="noopener">المنصة الذكية للتصحيح</a>
+      <a class="btn btn-ghost" href="https://terreyoucef-hue.github.io/manassa-imtihanat-raqmana-ghloudj-youssef/" target="_blank" rel="noopener">الامتحانات والرقمنة</a>
+    </div>
+    <div class="badges">
+      <span>أي متصفح حديث</span>
+      <span>الهاتف · اللوحي · الحاسوب</span>
+      <span>العربية · Français · English</span>
+      <span>مجانية ومفتوحة دائماً</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="sig">من إعداد الأستاذ غلوج يوسف — ناظر التعليم الابتدائي — مدرسة 08 ماي 45 أولاد رشاش، ولاية خنشلة · جميع الحقوق محفوظة © 2026</p>
+    <nav aria-label="روابط المنصات">
+      <a href="https://terreyoucef-hue.github.io/manassa-chamila-ghloudj-youssef/" target="_blank" rel="noopener">المنصة الشاملة</a>
+      <a href="https://terreyoucef-hue.github.io/manassa-dhakia-ghloudj-youssef/" target="_blank" rel="noopener">المنصة الذكية</a>
+      <a href="https://terreyoucef-hue.github.io/manassa-imtihanat-raqmana-ghloudj-youssef/" target="_blank" rel="noopener">الامتحانات والرقمنة</a>
+      <a href="#top">العودة للأعلى</a>
+    </nav>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="العودة للأعلى"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></svg></button>
+
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="تكبير النموذج">
+  <div class="lb-box">
+    <button class="iconbtn x" id="lbClose" aria-label="إغلاق التكبير"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <h3 id="lbTitle"></h3>
+    <div id="lbBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  /* Theme */
+  var root=document.documentElement;
+  function applyTheme(t){root.setAttribute("data-theme",t);}
+  try{
+    if(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches){applyTheme("dark");}
+  }catch(e){}
+  document.getElementById("themeBtn").addEventListener("click",function(){
+    applyTheme(root.getAttribute("data-theme")==="dark"?"light":"dark");
+  });
+  /* Mobile menu */
+  var mnav=document.getElementById("mnav");
+  document.getElementById("burgerBtn").addEventListener("click",function(){mnav.classList.toggle("open");});
+  mnav.addEventListener("click",function(e){if(e.target.tagName==="A"){mnav.classList.remove("open");}});
+  /* Download this page as HTML */
+  document.getElementById("dlBtn").addEventListener("click",function(){
+    var html="<!doctype html>\n"+document.documentElement.outerHTML;
+    var blob=new Blob([html],{type:"text/html;charset=utf-8"});
+    var a=document.createElement("a");
+    a.href=URL.createObjectURL(blob);
+    a.download="منصة-الأستاذ-غلوج-يوسف.html";
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(a.href);},4000);
+  });
+  /* Animated counters */
+  var counters=document.querySelectorAll("[data-count]");
+  function runCounter(el){
+    var target=parseInt(el.getAttribute("data-count"),10),start=null,dur=1100;
+    function tick(ts){
+      if(!start)start=ts;
+      var p=Math.min((ts-start)/dur,1);
+      el.textContent=Math.round(target*p);
+      if(p<1)requestAnimationFrame(tick);else el.textContent=target;
+    }
+    requestAnimationFrame(tick);
+  }
+  /* Reveal on scroll + counters */
+  var io=("IntersectionObserver" in window)?new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        en.target.classList.add("in");
+        en.target.querySelectorAll("[data-count]").forEach(runCounter);
+        if(en.target.hasAttribute("data-count"))runCounter(en.target);
+        io.unobserve(en.target);
+      }
+    });
+  },{threshold:0.15}):null;
+  document.querySelectorAll(".reveal").forEach(function(el){ if(io)io.observe(el); else el.classList.add("in"); });
+  document.querySelectorAll(".stat").forEach(function(el){ if(io)io.observe(el); });
+  /* Tour tabs */
+  var tsteps=document.querySelectorAll(".tstep"),tpanels=document.querySelectorAll(".tpanel");
+  tsteps.forEach(function(btn){
+    btn.addEventListener("click",function(){
+      tsteps.forEach(function(b){b.classList.remove("on");});
+      tpanels.forEach(function(p){p.classList.remove("on");});
+      btn.classList.add("on");
+      document.querySelector('[data-panel="'+btn.getAttribute("data-tour")+'"]').classList.add("on");
+    });
+  });
+  /* Template filter */
+  var tplBtns=document.querySelectorAll("#tplFilter button"),tplChips=document.querySelectorAll("#tplPills .chip");
+  tplBtns.forEach(function(btn){
+    btn.addEventListener("click",function(){
+      tplBtns.forEach(function(b){b.classList.remove("on");});
+      btn.classList.add("on");
+      var ph=btn.getAttribute("data-phase");
+      tplChips.forEach(function(ch){
+        var list=(ch.getAttribute("data-ph")||"").split(" ");
+        ch.classList.toggle("hide",ph!=="all"&&list.indexOf(ph)===-1);
+      });
+    });
+  });
+  /* Library filter */
+  var libBtns=document.querySelectorAll("#libFilter button"),libCards=document.querySelectorAll(".libcard");
+  libBtns.forEach(function(btn){
+    btn.addEventListener("click",function(){
+      libBtns.forEach(function(b){b.classList.remove("on");});
+      btn.classList.add("on");
+      var s=btn.getAttribute("data-sub");
+      libCards.forEach(function(c){c.classList.toggle("hide",s!=="all"&&c.getAttribute("data-sub")!==s);});
+    });
+  });
+  /* Lightbox */
+  var lb=document.getElementById("lightbox"),lbTitle=document.getElementById("lbTitle"),lbBody=document.getElementById("lbBody");
+  function openLB(title,node){
+    lbTitle.textContent=title;
+    lbBody.innerHTML="";
+    lbBody.appendChild(node);
+    lb.classList.add("open");
+    document.body.style.overflow="hidden";
+  }
+  function closeLB(){lb.classList.remove("open");document.body.style.overflow="";}
+  document.querySelectorAll(".mock").forEach(function(m){
+    m.addEventListener("click",function(){
+      var clone=m.cloneNode(true);
+      var z=clone.querySelector(".zoom");if(z)z.remove();
+      clone.style.cursor="default";
+      openLB(m.getAttribute("data-zoom")||"نموذج مكبّر",clone);
+    });
+  });
+  libCards.forEach(function(c){
+    c.addEventListener("click",function(){
+      var art=c.querySelector(".art").cloneNode(true);
+      art.style.minHeight="260px";
+      var svg=art.querySelector("svg");
+      if(svg){svg.style.width="min(420px,80vw)";svg.style.height="auto";}
+      openLB(c.getAttribute("data-title"),art);
+    });
+  });
+  document.getElementById("lbClose").addEventListener("click",closeLB);
+  lb.addEventListener("click",function(e){if(e.target===lb)closeLB();});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")closeLB();});
+  /* FAQ accordion */
+  document.querySelectorAll(".fitem").forEach(function(item){
+    var btn=item.querySelector(".q"),pm=item.querySelector(".pm");
+    btn.addEventListener("click",function(){
+      var wasOpen=item.classList.contains("open");
+      document.querySelectorAll(".fitem.open").forEach(function(o){o.classList.remove("open");o.querySelector(".pm").textContent="+";});
+      if(!wasOpen){item.classList.add("open");pm.textContent="−";}
+    });
+  });
+  /* Active nav + back to top */
+  var navLinks=document.querySelectorAll("#mainNav a");
+  var secIds=["tools","tour","assistant","web","library","faq"];
+  var toTop=document.getElementById("toTop");
+  window.addEventListener("scroll",function(){
+    toTop.classList.toggle("show",window.scrollY>600);
+    var cur="";
+    secIds.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el&&el.getBoundingClientRect().top<=140)cur=id;
+    });
+    navLinks.forEach(function(a){a.classList.toggle("active",a.getAttribute("href")==="#"+cur);});
+  },{passive:true});
+  toTop.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});
+})();
+</script>
+</body>
+</html>
