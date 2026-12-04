@@ -174,6 +174,11 @@ table.memo th{background:var(--disc-soft);color:var(--ink2);font-weight:800;widt
 .step h3{font-size:17px;margin-bottom:5px}
 .step p{font-size:14.5px}
 .reassure{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.plat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:36px;text-align:start}
+.plat-grid .card{display:flex;flex-direction:column}
+.plat-grid .card p{flex:1}
+.plat-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.plat-actions .btn{padding:9px 20px;font-size:15px}
 /* ---------- Library ---------- */
 .lib-nums{display:flex;gap:44px;justify-content:center;text-align:center;margin-bottom:8px;flex-wrap:wrap}
 .lib-nums b{display:block;font-size:40px;font-weight:900;color:var(--blue);line-height:1.2}
@@ -233,6 +238,7 @@ footer nav a{font-weight:700;font-size:14.5px;padding:8px 10px}
   .bdoc{border-inline-end:0;border-bottom:1px solid var(--line-soft)}
   .detail{grid-template-columns:1fr;gap:26px;padding:42px 0}
   .reassure{grid-template-columns:1fr}
+  .plat-grid{grid-template-columns:1fr}
   .libgrid{grid-template-columns:repeat(2,1fr)}
   .hero{padding-top:52px}
   .hero-btns .btn{width:100%}
@@ -665,10 +671,32 @@ footer nav a{font-weight:700;font-size:14.5px;padding:8px 10px}
       <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4.5"/><path d="M11.2 11.8 20 3M17 5l3 3M14 8l2.5 2.5"/></svg></span><h3>بلا مفتاح تفعيل</h3><p>لا أكواد، لا رسائل تفعيل، لا انتظار: تفتح المنصة فتعمل.</p></article>
       <article class="card"><span class="icd"><svg class="ic" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg></span><h3>بياناتك على جهازك</h3><p>أقسامك وتلاميذك ونقاطك محفوظة محلياً، وتخرج بنسخة احتياطية وقتما تشاء.</p></article>
     </div>
+    <div class="plat-grid reveal">
+      <article class="card">
+        <span class="icd"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9.5h18M8 2v4M16 2v4M7 13.5h4M7 17h7"/></svg></span>
+        <h3>منصة أستاذ DZ – غلوج يوسف<span class="newtag">جديد</span></h3>
+        <p>للابتدائي والمتوسط: شبكة 2026/2027 الرسمية (القرار 16) مع محرّر مرن للشبكات والتوقيت، ومخططات حصص التعلم 2020 والمخططات السنوية المكيّفة وتوزيع ميادين اللغة العربية، وأقسام المتوسط الأربعة عشر، وتسجيل بكود تفعيل يدوي.</p>
+        <div class="plat-actions">
+          <a class="btn btn-pri" href="https://terreyoucef-hue.github.io/ostad-dz-ghloudj-youssef/" target="_blank" rel="noopener">افتح المنصة</a>
+          <a class="btn btn-sec" href="https://raw.githubusercontent.com/terreyoucef-hue/ostad-dz-ghloudj-youssef/main/ostaddz-app.apk" target="_blank" rel="noopener">تحميل APK</a>
+        </div>
+      </article>
+      <article class="card">
+        <span class="icd"><svg class="ic" viewBox="0 0 24 24"><rect x="2.5" y="5" width="15" height="14" rx="2.5"/><path d="M17.5 10.3 21.5 6.8v10.4l-4-3.5"/><path d="M9.8 9.6v4.8L14 12z" fill="currentColor" stroke="none"/></svg></span>
+        <h3>استوديو الفيديو التعليمي والديني – غلوج يوسف<span class="newtag">جديد</span></h3>
+        <p>تسعة قوالب جاهزة تعليمية ودينية، موشن جرافيك متزامن مع الصوت، إنشاء فيديو كامل من فكرة واحدة، وتصدير MP4 احترافي.</p>
+        <div class="plat-actions">
+          <a class="btn btn-pri" href="https://terreyoucef-hue.github.io/studio-video-ghloudj-youssef/" target="_blank" rel="noopener">افتح الاستوديو</a>
+          <a class="btn btn-sec" href="https://raw.githubusercontent.com/terreyoucef-hue/studio-video-ghloudj-youssef/main/videostudio-app.apk" target="_blank" rel="noopener">تحميل APK</a>
+        </div>
+      </article>
+    </div>
     <div style="text-align:center;margin-top:36px" class="reveal">
       <a class="btn btn-pri" href="https://terreyoucef-hue.github.io/manassa-chamila-ghloudj-youssef/" target="_blank" rel="noopener">المنصة الشاملة</a>
       <a class="btn btn-sec" href="https://terreyoucef-hue.github.io/manassa-imtihanat-raqmana-ghloudj-youssef/" target="_blank" rel="noopener">منصة الامتحانات والرقمنة</a>
       <a class="btn btn-sec" href="https://terreyoucef-hue.github.io/ajala-awalim-ghloudj-youssef/" target="_blank" rel="noopener">عجلة العوالم – غلوج يوسف</a>
+      <a class="btn btn-sec" href="https://terreyoucef-hue.github.io/ostad-dz-ghloudj-youssef/" target="_blank" rel="noopener">منصة أستاذ DZ</a>
+      <a class="btn btn-sec" href="https://terreyoucef-hue.github.io/studio-video-ghloudj-youssef/" target="_blank" rel="noopener">استوديو الفيديو التعليمي والديني</a>
     </div>
   </div>
 </section>
@@ -783,6 +811,8 @@ footer nav a{font-weight:700;font-size:14.5px;padding:8px 10px}
       <a class="btn btn-ghost" href="https://terreyoucef-hue.github.io/manassa-dhakia-ghloudj-youssef/" target="_blank" rel="noopener">المنصة الذكية للتصحيح</a>
       <a class="btn btn-ghost" href="https://terreyoucef-hue.github.io/manassa-imtihanat-raqmana-ghloudj-youssef/" target="_blank" rel="noopener">الامتحانات والرقمنة</a>
       <a class="btn btn-ghost" href="https://terreyoucef-hue.github.io/ajala-awalim-ghloudj-youssef/" target="_blank" rel="noopener">عجلة العوالم – غلوج يوسف</a>
+      <a class="btn btn-ghost" href="https://terreyoucef-hue.github.io/ostad-dz-ghloudj-youssef/" target="_blank" rel="noopener">منصة أستاذ DZ</a>
+      <a class="btn btn-ghost" href="https://terreyoucef-hue.github.io/studio-video-ghloudj-youssef/" target="_blank" rel="noopener">استوديو الفيديو التعليمي والديني</a>
     </div>
     <div class="badges">
       <span>أي متصفح حديث</span>
@@ -803,6 +833,10 @@ footer nav a{font-weight:700;font-size:14.5px;padding:8px 10px}
       <a href="https://terreyoucef-hue.github.io/manassa-dhakia-ghloudj-youssef/" target="_blank" rel="noopener">المنصة الذكية</a>
       <a href="https://terreyoucef-hue.github.io/manassa-imtihanat-raqmana-ghloudj-youssef/" target="_blank" rel="noopener">الامتحانات والرقمنة</a>
       <a href="https://terreyoucef-hue.github.io/ajala-awalim-ghloudj-youssef/" target="_blank" rel="noopener">عجلة العوالم – غلوج يوسف</a>
+      <a href="https://terreyoucef-hue.github.io/ostad-dz-ghloudj-youssef/" target="_blank" rel="noopener">منصة أستاذ DZ</a>
+      <a href="https://raw.githubusercontent.com/terreyoucef-hue/ostad-dz-ghloudj-youssef/main/ostaddz-app.apk" target="_blank" rel="noopener">APK أستاذ DZ</a>
+      <a href="https://terreyoucef-hue.github.io/studio-video-ghloudj-youssef/" target="_blank" rel="noopener">استوديو الفيديو التعليمي والديني</a>
+      <a href="https://raw.githubusercontent.com/terreyoucef-hue/studio-video-ghloudj-youssef/main/videostudio-app.apk" target="_blank" rel="noopener">APK استوديو الفيديو</a>
       <a href="#top">العودة للأعلى</a>
     </nav>
   </div>
